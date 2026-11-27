@@ -1,0 +1,2054 @@
+{
+  "note": "All investors, firms, startups and emails in this file are fictional.",
+  "investors": [
+    {
+      "id": "inv-001",
+      "name": "Siddharth Mehta",
+      "firm": "Meadow Peak Capital",
+      "location": "Mumbai",
+      "email": "siddharth@meadowpeakcapital.example",
+      "domains": [
+        "FinTech",
+        "Web3 & Crypto"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 18,
+      "deals": 36,
+      "thesis": "We back teams rebuilding how India saves, borrows and pays, from UPI-first apps to credit for small businesses. We fund builders of open blockchain infrastructure, wallets and decentralized applications with real users. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Stakehive",
+          "description": "A DeFi protocol for pooled staking with transparent on-chain rewards.",
+          "domain": "Web3 & Crypto"
+        },
+        {
+          "name": "Ledgerly",
+          "description": "Expense cards and automated bookkeeping for small companies.",
+          "domain": "FinTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-002",
+      "name": "Sana Kulkarni",
+      "firm": "Monsoon Gate Capital",
+      "location": "Delhi NCR",
+      "email": "sana@monsoongatecapital.example",
+      "domains": [
+        "EdTech",
+        "Media & Entertainment"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 9,
+      "deals": 14,
+      "thesis": "We invest in learning products that measurably improve outcomes for students, teachers and working professionals. We invest in creators, streaming, gaming and the tools behind the next generation of entertainment. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Reelroot",
+          "description": "A short video streaming app for regional language creators.",
+          "domain": "Media & Entertainment"
+        },
+        {
+          "name": "ClassNest",
+          "description": "Attendance, homework and fee software for small schools.",
+          "domain": "EdTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-003",
+      "name": "Ishita Kulkarni",
+      "firm": "Comet Trail Ventures",
+      "location": "Chennai",
+      "email": "ishita@comettrailventures.example",
+      "domains": [
+        "Web3 & Crypto"
+      ],
+      "stages": [
+        "Series A"
+      ],
+      "check_size": "$2M-$8M",
+      "years_investing": 5,
+      "deals": 14,
+      "thesis": "We fund builders of open blockchain infrastructure, wallets and decentralized applications with real users. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Chainpost",
+          "description": "Developer APIs to deploy and monitor smart contracts across chains.",
+          "domain": "Web3 & Crypto"
+        },
+        {
+          "name": "Stakehive",
+          "description": "A DeFi protocol for pooled staking with transparent on-chain rewards.",
+          "domain": "Web3 & Crypto"
+        }
+      ]
+    },
+    {
+      "id": "inv-004",
+      "name": "Diya Khanna",
+      "firm": "Harbor Spark Angels",
+      "location": "Hyderabad",
+      "email": "diya@harborsparkangels.example",
+      "domains": [
+        "Healthcare",
+        "AI & ML"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 7,
+      "deals": 22,
+      "thesis": "We support companies making quality care cheaper and closer to patients, from telemedicine to remote monitoring. We invest in AI-native companies and the infrastructure, models and tooling that developers build on. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Pulsewise",
+          "description": "Remote monitoring of heart patients with alerts for their cardiologist.",
+          "domain": "Healthcare"
+        },
+        {
+          "name": "Promptforge",
+          "description": "An LLM platform for companies to build chatbots on their own documents.",
+          "domain": "AI & ML"
+        }
+      ]
+    },
+    {
+      "id": "inv-005",
+      "name": "Leela Iyer",
+      "firm": "Harbor Spark Partners",
+      "location": "Pune",
+      "email": "leela@harborsparkpartners.example",
+      "domains": [
+        "BioTech"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 12,
+      "deals": 22,
+      "thesis": "We partner with scientists turning lab breakthroughs in genomics and drug discovery into companies. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Assaypoint",
+          "description": "Rapid paper-based test kits for infectious diseases.",
+          "domain": "BioTech"
+        },
+        {
+          "name": "Genomica Tide",
+          "description": "Low-cost genome sequencing analysis for rare disease diagnosis.",
+          "domain": "BioTech"
+        },
+        {
+          "name": "Cellforge",
+          "description": "Contract biomanufacturing of enzymes and proteins.",
+          "domain": "BioTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-006",
+      "name": "Rohan Iyer",
+      "firm": "Tidal Gate Fund",
+      "location": "Singapore",
+      "email": "rohan@tidalgatefund.example",
+      "domains": [
+        "AgriTech",
+        "IoT"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 3,
+      "deals": 9,
+      "thesis": "We back products that raise farmer incomes through better data, inputs and access to markets. We fund connected hardware and sensor platforms that turn physical operations into real-time data. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Wearwell",
+          "description": "A fitness band platform for corporate wellness programs.",
+          "domain": "IoT"
+        },
+        {
+          "name": "Cropcast",
+          "description": "Satellite and weather data to predict crop yield for each farm.",
+          "domain": "AgriTech"
+        },
+        {
+          "name": "Homegrid",
+          "description": "A hub that connects and automates smart home devices.",
+          "domain": "IoT"
+        }
+      ]
+    },
+    {
+      "id": "inv-007",
+      "name": "Tara Chawla",
+      "firm": "Lantern Peak Fund",
+      "location": "Singapore",
+      "email": "tara@lanternpeakfund.example",
+      "domains": [
+        "Cybersecurity"
+      ],
+      "stages": [
+        "Series A"
+      ],
+      "check_size": "$2M-$8M",
+      "years_investing": 3,
+      "deals": 6,
+      "thesis": "We invest in security companies that protect businesses and people from breaches, fraud and identity theft. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Keyward",
+          "description": "Passwordless login and identity management for enterprises.",
+          "domain": "Cybersecurity"
+        },
+        {
+          "name": "Breachbeacon",
+          "description": "Continuous scanning of cloud accounts for misconfigurations.",
+          "domain": "Cybersecurity"
+        },
+        {
+          "name": "Shieldnest",
+          "description": "Phishing detection for company email inboxes.",
+          "domain": "Cybersecurity"
+        }
+      ]
+    },
+    {
+      "id": "inv-008",
+      "name": "Karan Mehta",
+      "firm": "Saffron Field Fund",
+      "location": "Mumbai",
+      "email": "karan@saffronfieldfund.example",
+      "domains": [
+        "IoT",
+        "EnergyTech"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "check_size": "$250K-$1M",
+      "years_investing": 10,
+      "deals": 32,
+      "thesis": "We fund connected hardware and sensor platforms that turn physical operations into real-time data. We fund climate and energy companies cutting emissions through solar, storage, EV charging and efficiency. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Chargeway",
+          "description": "A network of fast EV charging stations on highways.",
+          "domain": "EnergyTech"
+        },
+        {
+          "name": "Homegrid",
+          "description": "A hub that connects and automates smart home devices.",
+          "domain": "IoT"
+        },
+        {
+          "name": "Carbonly",
+          "description": "Software that tracks and reports a company's carbon emissions.",
+          "domain": "EnergyTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-009",
+      "name": "Siddharth Kulkarni",
+      "firm": "Coral Peak Fund",
+      "location": "Delhi NCR",
+      "email": "siddharth@coralpeakfund.example",
+      "domains": [
+        "AI & ML",
+        "Enterprise SaaS"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 2,
+      "deals": 3,
+      "thesis": "We invest in AI-native companies and the infrastructure, models and tooling that developers build on. We back B2B software companies that automate core workflows for finance, HR and operations teams. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Flowdesk",
+          "description": "Workflow automation for finance approvals.",
+          "domain": "Enterprise SaaS"
+        },
+        {
+          "name": "Payrollpal",
+          "description": "Payroll and HR software for growing companies.",
+          "domain": "Enterprise SaaS"
+        },
+        {
+          "name": "Teamtable",
+          "description": "Project tracking and collaboration for remote teams.",
+          "domain": "Enterprise SaaS"
+        },
+        {
+          "name": "Modelmesh",
+          "description": "MLOps tooling to deploy, version and monitor machine learning models.",
+          "domain": "AI & ML"
+        }
+      ]
+    },
+    {
+      "id": "inv-010",
+      "name": "Rahul Mehta",
+      "firm": "Quartz Gate Capital",
+      "location": "Chennai",
+      "email": "rahul@quartzgatecapital.example",
+      "domains": [
+        "Robotics"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$250K-$1M",
+      "years_investing": 14,
+      "deals": 24,
+      "thesis": "We back robotics teams automating physical work in factories, warehouses and fields. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Botbrain",
+          "description": "Software to program industrial robots without code.",
+          "domain": "Robotics"
+        },
+        {
+          "name": "Armature",
+          "description": "Low-cost robotic arms for small manufacturing units.",
+          "domain": "Robotics"
+        },
+        {
+          "name": "Skyreap",
+          "description": "Agricultural drones that spray crops precisely.",
+          "domain": "Robotics"
+        },
+        {
+          "name": "Pickbot",
+          "description": "Warehouse robots that pick and sort parcels.",
+          "domain": "Robotics"
+        }
+      ]
+    },
+    {
+      "id": "inv-011",
+      "name": "Ishita Menon",
+      "firm": "Harbor Gate Capital",
+      "location": "Singapore",
+      "email": "ishita@harborgatecapital.example",
+      "domains": [
+        "AR/VR & Metaverse",
+        "Media & Entertainment"
+      ],
+      "stages": [
+        "Series A"
+      ],
+      "check_size": "$1M-$5M",
+      "years_investing": 13,
+      "deals": 39,
+      "thesis": "We invest in immersive computing: AR, VR, 3D content and virtual worlds people actually return to. We invest in creators, streaming, gaming and the tools behind the next generation of entertainment. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Twinspace",
+          "description": "Digital twins of buildings viewable in VR headsets.",
+          "domain": "AR/VR & Metaverse"
+        },
+        {
+          "name": "Reelroot",
+          "description": "A short video streaming app for regional language creators.",
+          "domain": "Media & Entertainment"
+        }
+      ]
+    },
+    {
+      "id": "inv-012",
+      "name": "Aditi Bose",
+      "firm": "Lantern Gate Partners",
+      "location": "Pune",
+      "email": "aditi@lanterngatepartners.example",
+      "domains": [
+        "EnergyTech",
+        "Mobility & Automotive"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 17,
+      "deals": 46,
+      "thesis": "We fund climate and energy companies cutting emissions through solar, storage, EV charging and efficiency. We fund electric and shared mobility: EVs, two-wheelers, ride-hailing and vehicle software. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Chargeway",
+          "description": "A network of fast EV charging stations on highways.",
+          "domain": "EnergyTech"
+        },
+        {
+          "name": "Suncraft",
+          "description": "Rooftop solar installation with monthly subscription pricing.",
+          "domain": "EnergyTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-013",
+      "name": "Aarav Nair",
+      "firm": "Tidal Field Angels",
+      "location": "Pune",
+      "email": "aarav@tidalfieldangels.example",
+      "domains": [
+        "LegalTech"
+      ],
+      "stages": [
+        "Series A",
+        "Series B"
+      ],
+      "check_size": "$1M-$5M",
+      "years_investing": 2,
+      "deals": 6,
+      "thesis": "We back software that makes legal work and compliance faster, cheaper and easier to understand. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Clausewise",
+          "description": "AI contract review that flags risky clauses for lawyers.",
+          "domain": "LegalTech"
+        },
+        {
+          "name": "Complyo",
+          "description": "Compliance calendars that track regulatory deadlines for startups.",
+          "domain": "LegalTech"
+        },
+        {
+          "name": "Casetrack",
+          "description": "Case management and hearing reminders for law firms.",
+          "domain": "LegalTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-014",
+      "name": "Riya Bhat",
+      "firm": "Lantern Stone Angels",
+      "location": "Bengaluru",
+      "email": "riya@lanternstoneangels.example",
+      "domains": [
+        "GovTech"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 9,
+      "deals": 31,
+      "thesis": "We invest in technology that helps governments deliver public services to citizens digitally. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Recordsafe",
+          "description": "Digitising land and property records for state governments.",
+          "domain": "GovTech"
+        },
+        {
+          "name": "Civicdesk",
+          "description": "A citizen app to report potholes and track municipal complaints.",
+          "domain": "GovTech"
+        },
+        {
+          "name": "Policylens",
+          "description": "Dashboards that help officials track public scheme delivery.",
+          "domain": "GovTech"
+        },
+        {
+          "name": "Permitly",
+          "description": "Online building permits and approvals for city corporations.",
+          "domain": "GovTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-015",
+      "name": "Vikram Sen",
+      "firm": "Granite Spark Partners",
+      "location": "Chennai",
+      "email": "vikram@granitesparkpartners.example",
+      "domains": [
+        "Supply Chain & Logistics"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$250K-$1M",
+      "years_investing": 13,
+      "deals": 22,
+      "thesis": "We fund companies moving goods faster and cheaper, from freight marketplaces to last-mile delivery. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Lastmile Labs",
+          "description": "Route optimisation for last-mile delivery fleets.",
+          "domain": "Supply Chain & Logistics"
+        },
+        {
+          "name": "Fleetsight",
+          "description": "GPS tracking and fuel monitoring for truck fleets.",
+          "domain": "Supply Chain & Logistics"
+        }
+      ]
+    },
+    {
+      "id": "inv-016",
+      "name": "Neha Iyer",
+      "firm": "Banyan Spark Partners",
+      "location": "Pune",
+      "email": "neha@banyansparkpartners.example",
+      "domains": [
+        "Media & Entertainment",
+        "MarTech"
+      ],
+      "stages": [
+        "Series A"
+      ],
+      "check_size": "$2M-$8M",
+      "years_investing": 8,
+      "deals": 21,
+      "thesis": "We invest in creators, streaming, gaming and the tools behind the next generation of entertainment. We back marketing and growth software that helps brands find, convert and keep customers. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Mailmuse",
+          "description": "Email and WhatsApp marketing automation for D2C brands.",
+          "domain": "MarTech"
+        },
+        {
+          "name": "Rankrise",
+          "description": "SEO content planning software for marketing teams.",
+          "domain": "MarTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-017",
+      "name": "Kavya Chawla",
+      "firm": "Orchid Wave Capital",
+      "location": "Dubai",
+      "email": "kavya@orchidwavecapital.example",
+      "domains": [
+        "MarTech",
+        "E-commerce & Retail"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 6,
+      "deals": 17,
+      "thesis": "We back marketing and growth software that helps brands find, convert and keep customers. We fund D2C brands, marketplaces and retail software that change how people shop online and offline. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Mailmuse",
+          "description": "Email and WhatsApp marketing automation for D2C brands.",
+          "domain": "MarTech"
+        },
+        {
+          "name": "Cartcraft",
+          "description": "A store builder that lets small sellers launch an online shop in minutes.",
+          "domain": "E-commerce & Retail"
+        },
+        {
+          "name": "Shelfsense",
+          "description": "Point of sale and billing software for retail stores.",
+          "domain": "E-commerce & Retail"
+        }
+      ]
+    },
+    {
+      "id": "inv-018",
+      "name": "Riya Reddy",
+      "firm": "Lantern Field Angels",
+      "location": "Chennai",
+      "email": "riya@lanternfieldangels.example",
+      "domains": [
+        "FoodTech"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 18,
+      "deals": 60,
+      "thesis": "We invest across the food chain: delivery, cloud kitchens, nutrition and alternative proteins. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Nutrimind",
+          "description": "Personalised diet plans and meal tracking from a nutritionist.",
+          "domain": "FoodTech"
+        },
+        {
+          "name": "Tiffinly",
+          "description": "Home-cooked meal subscriptions delivered to offices.",
+          "domain": "FoodTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-019",
+      "name": "Zoya Reddy",
+      "firm": "Harbor Arc Angels",
+      "location": "Bengaluru",
+      "email": "zoya@harborarcangels.example",
+      "domains": [
+        "E-commerce & Retail",
+        "Fashion"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 18,
+      "deals": 45,
+      "thesis": "We fund D2C brands, marketplaces and retail software that change how people shop online and offline. We back fashion brands and platforms using technology for design, fit, resale and sustainability. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Shelfsense",
+          "description": "Point of sale and billing software for retail stores.",
+          "domain": "E-commerce & Retail"
+        },
+        {
+          "name": "Fitmirror",
+          "description": "Virtual try-on of clothes using your phone camera.",
+          "domain": "Fashion"
+        },
+        {
+          "name": "Quickbasket",
+          "description": "Ten-minute grocery delivery from dark stores.",
+          "domain": "E-commerce & Retail"
+        },
+        {
+          "name": "Loomlogic",
+          "description": "Software that helps fashion brands design and plan collections.",
+          "domain": "Fashion"
+        }
+      ]
+    },
+    {
+      "id": "inv-020",
+      "name": "Farhan Reddy",
+      "firm": "Indigo Gate Capital",
+      "location": "Chennai",
+      "email": "farhan@indigogatecapital.example",
+      "domains": [
+        "Fashion"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 5,
+      "deals": 14,
+      "thesis": "We back fashion brands and platforms using technology for design, fit, resale and sustainability. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Ecothread",
+          "description": "Sustainable apparel made from recycled fabric.",
+          "domain": "Fashion"
+        },
+        {
+          "name": "Fitmirror",
+          "description": "Virtual try-on of clothes using your phone camera.",
+          "domain": "Fashion"
+        },
+        {
+          "name": "Loomlogic",
+          "description": "Software that helps fashion brands design and plan collections.",
+          "domain": "Fashion"
+        }
+      ]
+    },
+    {
+      "id": "inv-021",
+      "name": "Riya Menon",
+      "firm": "Lotus Trail Fund",
+      "location": "Dubai",
+      "email": "riya@lotustrailfund.example",
+      "domains": [
+        "PropTech",
+        "FinTech"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 18,
+      "deals": 54,
+      "thesis": "We invest in software and marketplaces for buying, renting, building and managing real estate. We back teams rebuilding how India saves, borrows and pays, from UPI-first apps to credit for small businesses. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Paisaloop",
+          "description": "A UPI app that rounds up every payment and invests the spare change in mutual funds.",
+          "domain": "FinTech"
+        },
+        {
+          "name": "Colive Collective",
+          "description": "Managed co-living homes for students and young professionals.",
+          "domain": "PropTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-022",
+      "name": "Diya Mehta",
+      "firm": "Coral Trail Partners",
+      "location": "Singapore",
+      "email": "diya@coraltrailpartners.example",
+      "domains": [
+        "Mobility & Automotive"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 15,
+      "deals": 27,
+      "thesis": "We fund electric and shared mobility: EVs, two-wheelers, ride-hailing and vehicle software. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Autocare Plus",
+          "description": "Doorstep car servicing and repair booking.",
+          "domain": "Mobility & Automotive"
+        },
+        {
+          "name": "Zipwheel",
+          "description": "Electric scooter rentals for daily commuters.",
+          "domain": "Mobility & Automotive"
+        },
+        {
+          "name": "Drivemind",
+          "description": "Driver assistance software for commercial vehicles.",
+          "domain": "Mobility & Automotive"
+        }
+      ]
+    },
+    {
+      "id": "inv-023",
+      "name": "Kabir Rao",
+      "firm": "Lotus Field Partners",
+      "location": "Delhi NCR",
+      "email": "kabir@lotusfieldpartners.example",
+      "domains": [
+        "TravelTech",
+        "EventTech"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 5,
+      "deals": 12,
+      "thesis": "We back travel companies that make planning, booking and experiencing trips simpler. We invest in platforms for running, ticketing and engaging audiences at live and virtual events. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Wanderpass",
+          "description": "Curated weekend travel experiences near your city.",
+          "domain": "TravelTech"
+        },
+        {
+          "name": "Summitcast",
+          "description": "A platform for hosting virtual and hybrid conferences.",
+          "domain": "EventTech"
+        },
+        {
+          "name": "Staybook",
+          "description": "Booking software for homestays and small hotels.",
+          "domain": "TravelTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-024",
+      "name": "Zoya Nair",
+      "firm": "Quartz Wave Partners",
+      "location": "Pune",
+      "email": "zoya@quartzwavepartners.example",
+      "domains": [
+        "EventTech"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 13,
+      "deals": 20,
+      "thesis": "We invest in platforms for running, ticketing and engaging audiences at live and virtual events. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Crowdpulse",
+          "description": "Live polls and Q&A to engage event audiences.",
+          "domain": "EventTech"
+        },
+        {
+          "name": "Summitcast",
+          "description": "A platform for hosting virtual and hybrid conferences.",
+          "domain": "EventTech"
+        },
+        {
+          "name": "Ticketrail",
+          "description": "Ticketing and entry scanning for concerts and festivals.",
+          "domain": "EventTech"
+        },
+        {
+          "name": "Shaadiplan",
+          "description": "Wedding planning, vendor booking and guest management.",
+          "domain": "EventTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-025",
+      "name": "Ishita Gill",
+      "firm": "Comet Trail Capital",
+      "location": "Singapore",
+      "email": "ishita@comettrailcapital.example",
+      "domains": [
+        "SpaceTech"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 10,
+      "deals": 15,
+      "thesis": "We fund the new space economy: small satellites, launch, and products built on satellite data. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Terrascope",
+          "description": "Satellite imagery analytics for agriculture and insurance.",
+          "domain": "SpaceTech"
+        },
+        {
+          "name": "Orbitly",
+          "description": "Small satellites for internet-of-things connectivity.",
+          "domain": "SpaceTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-026",
+      "name": "Samar Joshi",
+      "firm": "Granite Wave Ventures",
+      "location": "Bengaluru",
+      "email": "samar@granitewaveventures.example",
+      "domains": [
+        "Enterprise SaaS"
+      ],
+      "stages": [
+        "Series A",
+        "Series B"
+      ],
+      "check_size": "$1M-$5M",
+      "years_investing": 10,
+      "deals": 16,
+      "thesis": "We back B2B software companies that automate core workflows for finance, HR and operations teams. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Flowdesk",
+          "description": "Workflow automation for finance approvals.",
+          "domain": "Enterprise SaaS"
+        },
+        {
+          "name": "Bookwise",
+          "description": "Cloud accounting and GST filing for SMEs.",
+          "domain": "Enterprise SaaS"
+        },
+        {
+          "name": "Payrollpal",
+          "description": "Payroll and HR software for growing companies.",
+          "domain": "Enterprise SaaS"
+        },
+        {
+          "name": "Teamtable",
+          "description": "Project tracking and collaboration for remote teams.",
+          "domain": "Enterprise SaaS"
+        }
+      ]
+    },
+    {
+      "id": "inv-027",
+      "name": "Anika Gill",
+      "firm": "Granite Bridge Angels",
+      "location": "Chennai",
+      "email": "anika@granitebridgeangels.example",
+      "domains": [
+        "FinTech"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 16,
+      "deals": 24,
+      "thesis": "We back teams rebuilding how India saves, borrows and pays, from UPI-first apps to credit for small businesses. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Ledgerly",
+          "description": "Expense cards and automated bookkeeping for small companies.",
+          "domain": "FinTech"
+        },
+        {
+          "name": "Khatabolt",
+          "description": "Digital ledger and working-capital loans for kirana shop owners.",
+          "domain": "FinTech"
+        },
+        {
+          "name": "Paisaloop",
+          "description": "A UPI app that rounds up every payment and invests the spare change in mutual funds.",
+          "domain": "FinTech"
+        },
+        {
+          "name": "Credora Labs",
+          "description": "Credit scoring for first-time borrowers using alternative data.",
+          "domain": "FinTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-028",
+      "name": "Meera Nair",
+      "firm": "Indigo Arc Capital",
+      "location": "Hyderabad",
+      "email": "meera@indigoarccapital.example",
+      "domains": [
+        "EdTech"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 11,
+      "deals": 28,
+      "thesis": "We invest in learning products that measurably improve outcomes for students, teachers and working professionals. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Quizzard",
+          "description": "Adaptive practice tests for engineering and medical entrance exams.",
+          "domain": "EdTech"
+        },
+        {
+          "name": "ClassNest",
+          "description": "Attendance, homework and fee software for small schools.",
+          "domain": "EdTech"
+        },
+        {
+          "name": "Skillcraft",
+          "description": "Short job-ready courses with mentor reviews for working professionals.",
+          "domain": "EdTech"
+        },
+        {
+          "name": "Vidyaverse",
+          "description": "Live online coding classes for school students in regional languages.",
+          "domain": "EdTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-029",
+      "name": "Nikhil Joshi",
+      "firm": "Quartz Trail Ventures",
+      "location": "Chennai",
+      "email": "nikhil@quartztrailventures.example",
+      "domains": [
+        "Web3 & Crypto",
+        "FinTech"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 15,
+      "deals": 47,
+      "thesis": "We fund builders of open blockchain infrastructure, wallets and decentralized applications with real users. We back teams rebuilding how India saves, borrows and pays, from UPI-first apps to credit for small businesses. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Credora Labs",
+          "description": "Credit scoring for first-time borrowers using alternative data.",
+          "domain": "FinTech"
+        },
+        {
+          "name": "Paisaloop",
+          "description": "A UPI app that rounds up every payment and invests the spare change in mutual funds.",
+          "domain": "FinTech"
+        },
+        {
+          "name": "Stakehive",
+          "description": "A DeFi protocol for pooled staking with transparent on-chain rewards.",
+          "domain": "Web3 & Crypto"
+        },
+        {
+          "name": "Mintwell",
+          "description": "A self-custody crypto wallet with social recovery.",
+          "domain": "Web3 & Crypto"
+        }
+      ]
+    },
+    {
+      "id": "inv-030",
+      "name": "Siddharth Reddy",
+      "firm": "Meadow Grove Capital",
+      "location": "Hyderabad",
+      "email": "siddharth@meadowgrovecapital.example",
+      "domains": [
+        "Healthcare",
+        "BioTech"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 15,
+      "deals": 28,
+      "thesis": "We support companies making quality care cheaper and closer to patients, from telemedicine to remote monitoring. We partner with scientists turning lab breakthroughs in genomics and drug discovery into companies. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Cellforge",
+          "description": "Contract biomanufacturing of enzymes and proteins.",
+          "domain": "BioTech"
+        },
+        {
+          "name": "Assaypoint",
+          "description": "Rapid paper-based test kits for infectious diseases.",
+          "domain": "BioTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-031",
+      "name": "Meera Chawla",
+      "firm": "Comet Peak Fund",
+      "location": "Hyderabad",
+      "email": "meera@cometpeakfund.example",
+      "domains": [
+        "BioTech"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 10,
+      "deals": 24,
+      "thesis": "We partner with scientists turning lab breakthroughs in genomics and drug discovery into companies. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Cellforge",
+          "description": "Contract biomanufacturing of enzymes and proteins.",
+          "domain": "BioTech"
+        },
+        {
+          "name": "Genomica Tide",
+          "description": "Low-cost genome sequencing analysis for rare disease diagnosis.",
+          "domain": "BioTech"
+        },
+        {
+          "name": "Assaypoint",
+          "description": "Rapid paper-based test kits for infectious diseases.",
+          "domain": "BioTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-032",
+      "name": "Rohan Joshi",
+      "firm": "Banyan Grove Fund",
+      "location": "Mumbai",
+      "email": "rohan@banyangrovefund.example",
+      "domains": [
+        "AgriTech",
+        "Supply Chain & Logistics"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 18,
+      "deals": 61,
+      "thesis": "We back products that raise farmer incomes through better data, inputs and access to markets. We fund companies moving goods faster and cheaper, from freight marketplaces to last-mile delivery. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Freightflow",
+          "description": "A marketplace matching shippers with available trucks.",
+          "domain": "Supply Chain & Logistics"
+        },
+        {
+          "name": "Stockroom",
+          "description": "Inventory and warehouse management software for distributors.",
+          "domain": "Supply Chain & Logistics"
+        }
+      ]
+    },
+    {
+      "id": "inv-033",
+      "name": "Nisha Gill",
+      "firm": "Meadow Peak Partners",
+      "location": "Delhi NCR",
+      "email": "nisha@meadowpeakpartners.example",
+      "domains": [
+        "Cybersecurity",
+        "Enterprise SaaS"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 12,
+      "deals": 39,
+      "thesis": "We invest in security companies that protect businesses and people from breaches, fraud and identity theft. We back B2B software companies that automate core workflows for finance, HR and operations teams. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Breachbeacon",
+          "description": "Continuous scanning of cloud accounts for misconfigurations.",
+          "domain": "Cybersecurity"
+        },
+        {
+          "name": "Bookwise",
+          "description": "Cloud accounting and GST filing for SMEs.",
+          "domain": "Enterprise SaaS"
+        },
+        {
+          "name": "Flowdesk",
+          "description": "Workflow automation for finance approvals.",
+          "domain": "Enterprise SaaS"
+        }
+      ]
+    },
+    {
+      "id": "inv-034",
+      "name": "Farhan Bhat",
+      "firm": "Quartz Field Angels",
+      "location": "Singapore",
+      "email": "farhan@quartzfieldangels.example",
+      "domains": [
+        "IoT",
+        "EnergyTech"
+      ],
+      "stages": [
+        "Series A"
+      ],
+      "check_size": "$1M-$5M",
+      "years_investing": 4,
+      "deals": 6,
+      "thesis": "We fund connected hardware and sensor platforms that turn physical operations into real-time data. We fund climate and energy companies cutting emissions through solar, storage, EV charging and efficiency. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Voltbank",
+          "description": "Battery energy storage systems for commercial buildings.",
+          "domain": "EnergyTech"
+        },
+        {
+          "name": "Sensorly",
+          "description": "Wireless sensors that monitor temperature in cold storage warehouses.",
+          "domain": "IoT"
+        }
+      ]
+    },
+    {
+      "id": "inv-035",
+      "name": "Omar Mehta",
+      "firm": "Juniper Peak Capital",
+      "location": "Mumbai",
+      "email": "omar@juniperpeakcapital.example",
+      "domains": [
+        "AI & ML"
+      ],
+      "stages": [
+        "Series A"
+      ],
+      "check_size": "$2M-$8M",
+      "years_investing": 10,
+      "deals": 15,
+      "thesis": "We invest in AI-native companies and the infrastructure, models and tooling that developers build on. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Promptforge",
+          "description": "An LLM platform for companies to build chatbots on their own documents.",
+          "domain": "AI & ML"
+        },
+        {
+          "name": "Modelmesh",
+          "description": "MLOps tooling to deploy, version and monitor machine learning models.",
+          "domain": "AI & ML"
+        }
+      ]
+    },
+    {
+      "id": "inv-036",
+      "name": "Anika Rao",
+      "firm": "Tidal Arc Capital",
+      "location": "Bengaluru",
+      "email": "anika@tidalarccapital.example",
+      "domains": [
+        "Robotics"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 16,
+      "deals": 43,
+      "thesis": "We back robotics teams automating physical work in factories, warehouses and fields. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Armature",
+          "description": "Low-cost robotic arms for small manufacturing units.",
+          "domain": "Robotics"
+        },
+        {
+          "name": "Pickbot",
+          "description": "Warehouse robots that pick and sort parcels.",
+          "domain": "Robotics"
+        },
+        {
+          "name": "Skyreap",
+          "description": "Agricultural drones that spray crops precisely.",
+          "domain": "Robotics"
+        }
+      ]
+    },
+    {
+      "id": "inv-037",
+      "name": "Kabir Pillai",
+      "firm": "Teak Bridge Angels",
+      "location": "Chennai",
+      "email": "kabir@teakbridgeangels.example",
+      "domains": [
+        "AR/VR & Metaverse"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 2,
+      "deals": 5,
+      "thesis": "We invest in immersive computing: AR, VR, 3D content and virtual worlds people actually return to. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Avatarium",
+          "description": "A virtual world where brands host 3D events with avatars.",
+          "domain": "AR/VR & Metaverse"
+        },
+        {
+          "name": "Twinspace",
+          "description": "Digital twins of buildings viewable in VR headsets.",
+          "domain": "AR/VR & Metaverse"
+        },
+        {
+          "name": "Holoroom",
+          "description": "VR training simulations for factory safety.",
+          "domain": "AR/VR & Metaverse"
+        }
+      ]
+    },
+    {
+      "id": "inv-038",
+      "name": "Rahul Khanna",
+      "firm": "Comet Trail Partners",
+      "location": "Mumbai",
+      "email": "rahul@comettrailpartners.example",
+      "domains": [
+        "EnergyTech"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 11,
+      "deals": 43,
+      "thesis": "We fund climate and energy companies cutting emissions through solar, storage, EV charging and efficiency. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Suncraft",
+          "description": "Rooftop solar installation with monthly subscription pricing.",
+          "domain": "EnergyTech"
+        },
+        {
+          "name": "Voltbank",
+          "description": "Battery energy storage systems for commercial buildings.",
+          "domain": "EnergyTech"
+        },
+        {
+          "name": "Chargeway",
+          "description": "A network of fast EV charging stations on highways.",
+          "domain": "EnergyTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-039",
+      "name": "Vikram Nair",
+      "firm": "Orchid Arc Fund",
+      "location": "Mumbai",
+      "email": "vikram@orchidarcfund.example",
+      "domains": [
+        "LegalTech"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 18,
+      "deals": 38,
+      "thesis": "We back software that makes legal work and compliance faster, cheaper and easier to understand. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Casetrack",
+          "description": "Case management and hearing reminders for law firms.",
+          "domain": "LegalTech"
+        },
+        {
+          "name": "Complyo",
+          "description": "Compliance calendars that track regulatory deadlines for startups.",
+          "domain": "LegalTech"
+        },
+        {
+          "name": "Nyaya Search",
+          "description": "Legal research search engine over court judgments.",
+          "domain": "LegalTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-040",
+      "name": "Karan Menon",
+      "firm": "Coral Spark Fund",
+      "location": "Pune",
+      "email": "karan@coralsparkfund.example",
+      "domains": [
+        "GovTech"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 16,
+      "deals": 40,
+      "thesis": "We invest in technology that helps governments deliver public services to citizens digitally. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Recordsafe",
+          "description": "Digitising land and property records for state governments.",
+          "domain": "GovTech"
+        },
+        {
+          "name": "Policylens",
+          "description": "Dashboards that help officials track public scheme delivery.",
+          "domain": "GovTech"
+        },
+        {
+          "name": "Permitly",
+          "description": "Online building permits and approvals for city corporations.",
+          "domain": "GovTech"
+        },
+        {
+          "name": "Civicdesk",
+          "description": "A citizen app to report potholes and track municipal complaints.",
+          "domain": "GovTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-041",
+      "name": "Siddharth Das",
+      "firm": "Banyan Grove Partners",
+      "location": "Mumbai",
+      "email": "siddharth@banyangrovepartners.example",
+      "domains": [
+        "Supply Chain & Logistics",
+        "E-commerce & Retail"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 11,
+      "deals": 23,
+      "thesis": "We fund companies moving goods faster and cheaper, from freight marketplaces to last-mile delivery. We fund D2C brands, marketplaces and retail software that change how people shop online and offline. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Shelfsense",
+          "description": "Point of sale and billing software for retail stores.",
+          "domain": "E-commerce & Retail"
+        },
+        {
+          "name": "Fleetsight",
+          "description": "GPS tracking and fuel monitoring for truck fleets.",
+          "domain": "Supply Chain & Logistics"
+        }
+      ]
+    },
+    {
+      "id": "inv-042",
+      "name": "Ishita Kapoor",
+      "firm": "Granite Peak Partners",
+      "location": "Singapore",
+      "email": "ishita@granitepeakpartners.example",
+      "domains": [
+        "Media & Entertainment",
+        "MarTech"
+      ],
+      "stages": [
+        "Series A",
+        "Series B"
+      ],
+      "check_size": "$1M-$5M",
+      "years_investing": 9,
+      "deals": 35,
+      "thesis": "We invest in creators, streaming, gaming and the tools behind the next generation of entertainment. We back marketing and growth software that helps brands find, convert and keep customers. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Influencr",
+          "description": "A platform to find and pay influencers for brand campaigns.",
+          "domain": "MarTech"
+        },
+        {
+          "name": "Beatbazaar",
+          "description": "A music streaming and licensing platform for independent artists.",
+          "domain": "Media & Entertainment"
+        },
+        {
+          "name": "Playnest",
+          "description": "Casual mobile games with multiplayer tournaments.",
+          "domain": "Media & Entertainment"
+        }
+      ]
+    },
+    {
+      "id": "inv-043",
+      "name": "Vikram Iyer",
+      "firm": "Meadow Trail Angels",
+      "location": "Delhi NCR",
+      "email": "vikram@meadowtrailangels.example",
+      "domains": [
+        "MarTech"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 6,
+      "deals": 18,
+      "thesis": "We back marketing and growth software that helps brands find, convert and keep customers. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Rankrise",
+          "description": "SEO content planning software for marketing teams.",
+          "domain": "MarTech"
+        },
+        {
+          "name": "Adlytic",
+          "description": "Analytics that show which ads actually bring paying customers.",
+          "domain": "MarTech"
+        },
+        {
+          "name": "Mailmuse",
+          "description": "Email and WhatsApp marketing automation for D2C brands.",
+          "domain": "MarTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-044",
+      "name": "Kavya Rao",
+      "firm": "Comet Arc Partners",
+      "location": "Delhi NCR",
+      "email": "kavya@cometarcpartners.example",
+      "domains": [
+        "FoodTech",
+        "E-commerce & Retail"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "check_size": "$250K-$1M",
+      "years_investing": 17,
+      "deals": 49,
+      "thesis": "We invest across the food chain: delivery, cloud kitchens, nutrition and alternative proteins. We fund D2C brands, marketplaces and retail software that change how people shop online and offline. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Kitchenhub",
+          "description": "Cloud kitchens that run multiple delivery-only restaurant brands.",
+          "domain": "FoodTech"
+        },
+        {
+          "name": "Brandloom",
+          "description": "A D2C home decor brand selling online.",
+          "domain": "E-commerce & Retail"
+        },
+        {
+          "name": "Quickbasket",
+          "description": "Ten-minute grocery delivery from dark stores.",
+          "domain": "E-commerce & Retail"
+        }
+      ]
+    },
+    {
+      "id": "inv-045",
+      "name": "Diya Pillai",
+      "firm": "Juniper Stone Fund",
+      "location": "Mumbai",
+      "email": "diya@juniperstonefund.example",
+      "domains": [
+        "E-commerce & Retail",
+        "MarTech"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 8,
+      "deals": 16,
+      "thesis": "We fund D2C brands, marketplaces and retail software that change how people shop online and offline. We back marketing and growth software that helps brands find, convert and keep customers. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Influencr",
+          "description": "A platform to find and pay influencers for brand campaigns.",
+          "domain": "MarTech"
+        },
+        {
+          "name": "Adlytic",
+          "description": "Analytics that show which ads actually bring paying customers.",
+          "domain": "MarTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-046",
+      "name": "Manav Menon",
+      "firm": "Granite Gate Ventures",
+      "location": "Pune",
+      "email": "manav@granitegateventures.example",
+      "domains": [
+        "Fashion",
+        "E-commerce & Retail"
+      ],
+      "stages": [
+        "Series A",
+        "Series B"
+      ],
+      "check_size": "$2M-$8M",
+      "years_investing": 15,
+      "deals": 50,
+      "thesis": "We back fashion brands and platforms using technology for design, fit, resale and sustainability. We fund D2C brands, marketplaces and retail software that change how people shop online and offline. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Shelfsense",
+          "description": "Point of sale and billing software for retail stores.",
+          "domain": "E-commerce & Retail"
+        },
+        {
+          "name": "Loomlogic",
+          "description": "Software that helps fashion brands design and plan collections.",
+          "domain": "Fashion"
+        }
+      ]
+    },
+    {
+      "id": "inv-047",
+      "name": "Tara Reddy",
+      "firm": "Tidal Arc Angels",
+      "location": "Singapore",
+      "email": "tara@tidalarcangels.example",
+      "domains": [
+        "PropTech"
+      ],
+      "stages": [
+        "Series A"
+      ],
+      "check_size": "$1M-$5M",
+      "years_investing": 10,
+      "deals": 37,
+      "thesis": "We invest in software and marketplaces for buying, renting, building and managing real estate. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Colive Collective",
+          "description": "Managed co-living homes for students and young professionals.",
+          "domain": "PropTech"
+        },
+        {
+          "name": "Valuhome",
+          "description": "Instant property valuation from recent sale data.",
+          "domain": "PropTech"
+        },
+        {
+          "name": "Buildbook",
+          "description": "Project management software for construction companies.",
+          "domain": "PropTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-048",
+      "name": "Zoya Joshi",
+      "firm": "Banyan Field Capital",
+      "location": "Chennai",
+      "email": "zoya@banyanfieldcapital.example",
+      "domains": [
+        "Mobility & Automotive"
+      ],
+      "stages": [
+        "Series A",
+        "Series B"
+      ],
+      "check_size": "$1M-$5M",
+      "years_investing": 4,
+      "deals": 9,
+      "thesis": "We fund electric and shared mobility: EVs, two-wheelers, ride-hailing and vehicle software. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Drivemind",
+          "description": "Driver assistance software for commercial vehicles.",
+          "domain": "Mobility & Automotive"
+        },
+        {
+          "name": "Rideshare Rani",
+          "description": "Ride-hailing with women drivers for women passengers.",
+          "domain": "Mobility & Automotive"
+        },
+        {
+          "name": "Zipwheel",
+          "description": "Electric scooter rentals for daily commuters.",
+          "domain": "Mobility & Automotive"
+        },
+        {
+          "name": "Autocare Plus",
+          "description": "Doorstep car servicing and repair booking.",
+          "domain": "Mobility & Automotive"
+        }
+      ]
+    },
+    {
+      "id": "inv-049",
+      "name": "Farhan Kapoor",
+      "firm": "Orchid Bridge Angels",
+      "location": "Singapore",
+      "email": "farhan@orchidbridgeangels.example",
+      "domains": [
+        "TravelTech",
+        "EventTech"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$25K-$100K",
+      "years_investing": 3,
+      "deals": 9,
+      "thesis": "We back travel companies that make planning, booking and experiencing trips simpler. We invest in platforms for running, ticketing and engaging audiences at live and virtual events. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Wanderpass",
+          "description": "Curated weekend travel experiences near your city.",
+          "domain": "TravelTech"
+        },
+        {
+          "name": "Summitcast",
+          "description": "A platform for hosting virtual and hybrid conferences.",
+          "domain": "EventTech"
+        },
+        {
+          "name": "Crowdpulse",
+          "description": "Live polls and Q&A to engage event audiences.",
+          "domain": "EventTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-050",
+      "name": "Nisha Bhat",
+      "firm": "Lotus Bridge Capital",
+      "location": "Hyderabad",
+      "email": "nisha@lotusbridgecapital.example",
+      "domains": [
+        "EventTech"
+      ],
+      "stages": [
+        "Series A"
+      ],
+      "check_size": "$2M-$8M",
+      "years_investing": 10,
+      "deals": 20,
+      "thesis": "We invest in platforms for running, ticketing and engaging audiences at live and virtual events. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Ticketrail",
+          "description": "Ticketing and entry scanning for concerts and festivals.",
+          "domain": "EventTech"
+        },
+        {
+          "name": "Crowdpulse",
+          "description": "Live polls and Q&A to engage event audiences.",
+          "domain": "EventTech"
+        },
+        {
+          "name": "Summitcast",
+          "description": "A platform for hosting virtual and hybrid conferences.",
+          "domain": "EventTech"
+        },
+        {
+          "name": "Shaadiplan",
+          "description": "Wedding planning, vendor booking and guest management.",
+          "domain": "EventTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-051",
+      "name": "Sana Mehta",
+      "firm": "Coral Spark Angels",
+      "location": "Singapore",
+      "email": "sana@coralsparkangels.example",
+      "domains": [
+        "SpaceTech"
+      ],
+      "stages": [
+        "Pre-seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 11,
+      "deals": 18,
+      "thesis": "We fund the new space economy: small satellites, launch, and products built on satellite data. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Groundlink",
+          "description": "Ground station as a service for satellite operators.",
+          "domain": "SpaceTech"
+        },
+        {
+          "name": "Terrascope",
+          "description": "Satellite imagery analytics for agriculture and insurance.",
+          "domain": "SpaceTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-052",
+      "name": "Aditi Kapoor",
+      "firm": "Ember Grove Ventures",
+      "location": "Hyderabad",
+      "email": "aditi@embergroveventures.example",
+      "domains": [
+        "Enterprise SaaS",
+        "AI & ML"
+      ],
+      "stages": [
+        "Series A",
+        "Series B"
+      ],
+      "check_size": "$2M-$8M",
+      "years_investing": 13,
+      "deals": 41,
+      "thesis": "We back B2B software companies that automate core workflows for finance, HR and operations teams. We invest in AI-native companies and the infrastructure, models and tooling that developers build on. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Payrollpal",
+          "description": "Payroll and HR software for growing companies.",
+          "domain": "Enterprise SaaS"
+        },
+        {
+          "name": "Modelmesh",
+          "description": "MLOps tooling to deploy, version and monitor machine learning models.",
+          "domain": "AI & ML"
+        }
+      ]
+    },
+    {
+      "id": "inv-053",
+      "name": "Aditi Nair",
+      "firm": "Quartz Bridge Ventures",
+      "location": "Delhi NCR",
+      "email": "aditi@quartzbridgeventures.example",
+      "domains": [
+        "FinTech"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 16,
+      "deals": 32,
+      "thesis": "We back teams rebuilding how India saves, borrows and pays, from UPI-first apps to credit for small businesses. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Paisaloop",
+          "description": "A UPI app that rounds up every payment and invests the spare change in mutual funds.",
+          "domain": "FinTech"
+        },
+        {
+          "name": "Credora Labs",
+          "description": "Credit scoring for first-time borrowers using alternative data.",
+          "domain": "FinTech"
+        },
+        {
+          "name": "Khatabolt",
+          "description": "Digital ledger and working-capital loans for kirana shop owners.",
+          "domain": "FinTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-054",
+      "name": "Leela Reddy",
+      "firm": "Tidal Wave Capital",
+      "location": "Bengaluru",
+      "email": "leela@tidalwavecapital.example",
+      "domains": [
+        "EdTech"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 2,
+      "deals": 7,
+      "thesis": "We invest in learning products that measurably improve outcomes for students, teachers and working professionals. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "ClassNest",
+          "description": "Attendance, homework and fee software for small schools.",
+          "domain": "EdTech"
+        },
+        {
+          "name": "Vidyaverse",
+          "description": "Live online coding classes for school students in regional languages.",
+          "domain": "EdTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-055",
+      "name": "Diya Chawla",
+      "firm": "Harbor Bridge Capital",
+      "location": "Singapore",
+      "email": "diya@harborbridgecapital.example",
+      "domains": [
+        "Web3 & Crypto",
+        "FinTech"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 18,
+      "deals": 60,
+      "thesis": "We fund builders of open blockchain infrastructure, wallets and decentralized applications with real users. We back teams rebuilding how India saves, borrows and pays, from UPI-first apps to credit for small businesses. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Paisaloop",
+          "description": "A UPI app that rounds up every payment and invests the spare change in mutual funds.",
+          "domain": "FinTech"
+        },
+        {
+          "name": "Khatabolt",
+          "description": "Digital ledger and working-capital loans for kirana shop owners.",
+          "domain": "FinTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-056",
+      "name": "Rohan Rao",
+      "firm": "Harbor Spark Ventures",
+      "location": "Hyderabad",
+      "email": "rohan@harborsparkventures.example",
+      "domains": [
+        "Healthcare"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 5,
+      "deals": 14,
+      "thesis": "We support companies making quality care cheaper and closer to patients, from telemedicine to remote monitoring. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Mindharbor",
+          "description": "Therapy sessions and mood tracking for mental health.",
+          "domain": "Healthcare"
+        },
+        {
+          "name": "Pulsewise",
+          "description": "Remote monitoring of heart patients with alerts for their cardiologist.",
+          "domain": "Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "inv-057",
+      "name": "Yash Joshi",
+      "firm": "Ember Bridge Capital",
+      "location": "Singapore",
+      "email": "yash@emberbridgecapital.example",
+      "domains": [
+        "BioTech"
+      ],
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "check_size": "$50K-$150K",
+      "years_investing": 8,
+      "deals": 18,
+      "thesis": "We partner with scientists turning lab breakthroughs in genomics and drug discovery into companies. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Assaypoint",
+          "description": "Rapid paper-based test kits for infectious diseases.",
+          "domain": "BioTech"
+        },
+        {
+          "name": "Genomica Tide",
+          "description": "Low-cost genome sequencing analysis for rare disease diagnosis.",
+          "domain": "BioTech"
+        },
+        {
+          "name": "Moleculeaf",
+          "description": "Machine learning to screen molecules for new antibiotics.",
+          "domain": "BioTech"
+        },
+        {
+          "name": "Cellforge",
+          "description": "Contract biomanufacturing of enzymes and proteins.",
+          "domain": "BioTech"
+        }
+      ]
+    },
+    {
+      "id": "inv-058",
+      "name": "Arjun Nair",
+      "firm": "Orchid Bridge Capital",
+      "location": "Hyderabad",
+      "email": "arjun@orchidbridgecapital.example",
+      "domains": [
+        "AgriTech",
+        "Supply Chain & Logistics"
+      ],
+      "stages": [
+        "Series A"
+      ],
+      "check_size": "$2M-$8M",
+      "years_investing": 13,
+      "deals": 28,
+      "thesis": "We back products that raise farmer incomes through better data, inputs and access to markets. We fund companies moving goods faster and cheaper, from freight marketplaces to last-mile delivery. We lead rounds once there is clear product-market fit.",
+      "portfolio": [
+        {
+          "name": "Fasalmitra",
+          "description": "Soil sensors and an app that tell farmers when to irrigate and fertilise.",
+          "domain": "AgriTech"
+        },
+        {
+          "name": "Cropcast",
+          "description": "Satellite and weather data to predict crop yield for each farm.",
+          "domain": "AgriTech"
+        },
+        {
+          "name": "Lastmile Labs",
+          "description": "Route optimisation for last-mile delivery fleets.",
+          "domain": "Supply Chain & Logistics"
+        },
+        {
+          "name": "Stockroom",
+          "description": "Inventory and warehouse management software for distributors.",
+          "domain": "Supply Chain & Logistics"
+        }
+      ]
+    },
+    {
+      "id": "inv-059",
+      "name": "Aditi Khanna",
+      "firm": "Banyan Stone Capital",
+      "location": "Hyderabad",
+      "email": "aditi@banyanstonecapital.example",
+      "domains": [
+        "Cybersecurity",
+        "Enterprise SaaS"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$250K-$1M",
+      "years_investing": 17,
+      "deals": 31,
+      "thesis": "We invest in security companies that protect businesses and people from breaches, fraud and identity theft. We back B2B software companies that automate core workflows for finance, HR and operations teams. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Breachbeacon",
+          "description": "Continuous scanning of cloud accounts for misconfigurations.",
+          "domain": "Cybersecurity"
+        },
+        {
+          "name": "Shieldnest",
+          "description": "Phishing detection for company email inboxes.",
+          "domain": "Cybersecurity"
+        },
+        {
+          "name": "Flowdesk",
+          "description": "Workflow automation for finance approvals.",
+          "domain": "Enterprise SaaS"
+        }
+      ]
+    },
+    {
+      "id": "inv-060",
+      "name": "Dev Pillai",
+      "firm": "Peacock Gate Ventures",
+      "location": "Mumbai",
+      "email": "dev@peacockgateventures.example",
+      "domains": [
+        "IoT"
+      ],
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "check_size": "$100K-$500K",
+      "years_investing": 18,
+      "deals": 35,
+      "thesis": "We fund connected hardware and sensor platforms that turn physical operations into real-time data. We like to be the first cheque, often before revenue.",
+      "portfolio": [
+        {
+          "name": "Homegrid",
+          "description": "A hub that connects and automates smart home devices.",
+          "domain": "IoT"
+        },
+        {
+          "name": "Wearwell",
+          "description": "A fitness band platform for corporate wellness programs.",
+          "domain": "IoT"
+        }
+      ]
+    }
+  ]
+}
