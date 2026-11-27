@@ -1,0 +1,5 @@
+fastembed>=0.7,<1
+numpy>=1.26
+streamlit>=1.40
+fastapi>=0.110
+uvicorn>=0.29
