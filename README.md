@@ -3,6 +3,8 @@
 [![CI](https://github.com/Adhvit-Singh/Investeeyy/actions/workflows/ci.yml/badge.svg)](https://github.com/Adhvit-Singh/Investeeyy/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+**Live demo:** https://investeeyy.streamlit.app
+
 Describe your startup in a sentence or two. Investeeyy figures out which business
 domain it belongs to (FinTech, AgriTech, EdTech...) and ranks investors by how close
 their investment thesis and past portfolio are to your idea.
