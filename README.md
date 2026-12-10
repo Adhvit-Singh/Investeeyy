@@ -3,7 +3,8 @@
 [![CI](https://github.com/Adhvit-Singh/Investeeyy/actions/workflows/ci.yml/badge.svg)](https://github.com/Adhvit-Singh/Investeeyy/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**Live demo:** https://investeeyy.streamlit.app
+**Live demo:** https://investeeyy.streamlit.app  
+<sub>Free hosting: if the app has been idle it shows a "wake up" button, and the first load takes about a minute.</sub>
 
 Describe your startup in a sentence or two. Investeeyy figures out which business
 domain it belongs to (FinTech, AgriTech, EdTech...) and ranks investors by how close
